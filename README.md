@@ -2,6 +2,18 @@
 
 [永联黑客松 · 19 项目录](https://github.com/cuic19053-hue/yonglian-ai-hackathon#projects) · [启动与演示](启动说明.md)
 
+## 演示视频
+
+**[▶ 观看演示 · 01:22](https://raw.githubusercontent.com/cuic19053-hue/yl-finance/main/media/demo.mp4)**　一百元平分，少的一分给谁？
+
+[![点击观看 10 多店经营与管报 的演示视频](media/cover.jpg)](https://raw.githubusercontent.com/cuic19053-hue/yl-finance/main/media/demo.mp4)
+
+00:00 查分摊明细　·　00:25 平分一百元　·　00:50 核对尾差
+
+1080p · 中文合成旁白与字幕 · 合成业务样例　[视频文件](https://github.com/cuic19053-hue/yl-finance/blob/main/media/demo.mp4) · [SRT 字幕](media/demo.zh-CN.srt)
+
+## 动手试算
+
 **10 · 最后一分钱分给哪家店**　打开项目后按 Alt + T。把第二家店的权重从 1 改成 2，再将总费用增加 1 分。
 
 合成样例核对　三店平分 100 元时，逐店四舍五入少分 1 分。按余数分配后总数始终相符。试算可导出并在本机复算，不改写业务单据。
